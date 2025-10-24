@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Standard Merit Awards 2025 | Standardedge Media Network</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    /* --- ABOUT PAGE DESIGN --- */
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to bottom, #ffffff, #f7f8fb);
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+/* ---------- HEADER ---------- */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(1, 18, 88, 0.9);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: top 0.3s ease, background 0.3s ease;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 30px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  width: 55px;
+  height: auto;
+}
+
+.logo-text {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.logo-text span {
+  color: #e02127;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 9px;
+  color: #d80505;
+}
+
+/* ---------- HAMBURGER MENU ---------- */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  background: #fff;
+  height: 3px;
+  width: 25px;
+  margin: 4px 0;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* When open, animate bars into an X */
+
+
+/* ---------- MOBILE STYLES ---------- */
+@media (max-width: 900px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: rgba(1, 18, 88, 0.993);
+    backdrop-filter: blur(16px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.575);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    color: #fff;
+    font-size: 1rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .is-active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .is-active .bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .is-active .bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+/* Hide header on scroll */
+header.hide {
+  top: -120px;
+}
+
+.about-hero h1 {
+    color: #011258;
+    text-align: center;
+    font-size: 2.3rem;
+    margin-top: 135px;
+    letter-spacing: 1px;
+    }
+
+    .about-hero p {
+      text-align: center;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #747474;
+    }
+
+    .about-container {
+      max-width: 950px;
+      margin: 80px auto;
+      padding: 40px 20px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #e02127;
+      line-height: 1.8;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .about-container h2 {
+      color: #011258;
+      margin-bottom: 20px;
+      border-left: 5px solid #e02127;
+      padding-left: 10px;
+    }
+
+    .about-container p {
+      margin-bottom: 18px;
+      color: #333;
+      font-size: 1.05rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      background-color: #e02127;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #c11b22;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 10px rgba(224, 33, 39, 0.3);
+    }
+
+    footer {
+      background: #021149;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 80px;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Navbar */
+
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="IMG_20251014_201747.jpg" alt="Standardedge Logo" class="nav-logo">
+      <h1 class="logo-text">STANDARDEDGE <span>MEDIA</span></h1>
+    </div>
+
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="index.html#team">Team</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#magazine">Magazine</a></li>
+      <li><a href="index.html#awards">Awards</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <section class="about-hero">
+    <h1>Standard Exclusive Magazine</h1>
+    <p>Discover who we are, what we do, and how we empower brands, creatives, and businesses across Africa through media, marketing, and innovation.</p>
+  </section>
+
+  <div class="about-container">
+    <h2>Our Story</h2>
+
+    <!-- Paste your full original write-up from the PDF here (no summary) -->
+    <p>
+        The Standardedge Media Network is pleased to inform you of its forth coming 
+        annual awards event taking place in the city of Abuja, the Federal Capital 
+        Territory in the month of November2025. This epoch making event is aimed at 
+        rewarding headwork and excellence at all ramifications in both public and 
+        private sectors. Twenty five deserving Nigerians from all walks of life will be 
+        bestowed with different categories of honours in recognition of their hardwork, 
+        achievements and unwavering commitment to the growth and development of 
+        Nigeria through their various fields of endeavours.
+    </p>
+
+    <a href="index.html#awards" class="back-btn">← Back to Home</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Standardedge Media Network. All Rights Reserved.</p>
+  </footer>
+
+<script>
+  let lastScrollTop = 0;
+    const header = document.querySelector('header');
+
+    window.addEventListener('scroll', function() {
+    let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (currentScroll > lastScrollTop) {
+      // Scrolling down → hide header
+      header.classList.add('hide');
+    } else {
+      // Scrolling up → show header
+      header.classList.remove('hide');
+    }
+
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll; // Prevent negative scroll
+  });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+  const mobileMenu = document.getElementById('mobile-menu');
+  const navLinks = document.querySelector('.nav-links');
+  const links = document.querySelectorAll('.nav-links a');
+
+  // Toggle menu open/close
+  mobileMenu.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+
+  // Close menu when a link is clicked
+  links.forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+    });
+  });
+
+    // Fade-in on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = {
+      threshold: 0.3,
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+</script>
+
+</body>
+</html>
